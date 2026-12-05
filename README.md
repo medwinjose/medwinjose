@@ -41,7 +41,7 @@
   <img alt="III. Selected Work" src="assets/section-work-light.svg" width="100%">
 </picture>
 
-<a href="https://github.com/medwinjose/crci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crci-dark.svg"><img alt="CRCI: Byzantine-fault-tolerant mesh networking, without consensus. Under 1 ms to isolate a misbehaving peer. Preprint." src="assets/card-crci-light.svg" width="49%"></picture></a><a href="https://github.com/medwinjose/sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sentinel-dark.svg"><img alt="SENTINEL: market-making that defends itself against toxic order flow. +10,843.99 ticks of adverse-selection cost saved under toxic flow." src="assets/card-sentinel-light.svg" width="49%"></picture></a>
+<a href="https://github.com/medwinjose/crci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crci-dark.svg"><img alt="CRCI v2.1: Byzantine-fault-tolerant mesh networking, without consensus. In a 500-node testbed a replaying relay is banned with 0 honest nodes hit. Preprint." src="assets/card-crci-light.svg" width="49%"></picture></a><a href="https://github.com/medwinjose/sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sentinel-dark.svg"><img alt="SENTINEL: a limit-order-book simulator for defending a market maker against spoofing. 30-cell phase-boundary sweep; results planned." src="assets/card-sentinel-light.svg" width="49%"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-city-dark.svg">
