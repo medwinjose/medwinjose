@@ -21,6 +21,7 @@ W = 840  # Matches the README column; images scale down on smaller screens.
 # Masthead
 # ==========================================================================
 TAGLINES = [  # none repeat the About text word for word
+    "I build systems that stay alive under failure.",
     "Quietly obsessed with correctness, latency and good typography.",
     "Every claim backed by a benchmark you can rerun.",
     "Happiest when the proof and the benchmark agree.",
