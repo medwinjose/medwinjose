@@ -41,7 +41,7 @@
   <img alt="III. Selected Work" src="assets/section-work-light.svg" width="100%">
 </picture>
 
-<a href="https://github.com/medwinjose/crci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crci-dark.svg"><img alt="CRCI v2.1: Byzantine-fault-tolerant mesh networking, without consensus. In a 500-node testbed a replaying relay is banned with 0 honest nodes hit. Preprint." src="assets/card-crci-light.svg" width="49%"></picture></a><a href="https://github.com/medwinjose/sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sentinel-dark.svg"><img alt="SENTINEL: a limit-order-book simulator for defending a market maker against spoofing. 30-cell phase-boundary sweep; results planned." src="assets/card-sentinel-light.svg" width="49%"></picture></a>
+<a href="https://github.com/medwinjose/crci"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-crci-dark.svg"><img alt="CRCI v2.1: local misbehaviour isolation for mesh networks, without consensus. A replaying node was banned by every neighbour in 162 of 162 emulation runs, with 0 honest nodes banned. Preprint." src="assets/card-crci-light.svg" width="49%"></picture></a><a href="https://github.com/medwinjose/sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sentinel-dark.svg"><img alt="SENTINEL: a limit-order-book exchange and market simulator that stays correct when replicas fail or lie. No two nodes diverged in 300 simulated runs with crashes and partitions." src="assets/card-sentinel-light.svg" width="49%"></picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-city-dark.svg">
