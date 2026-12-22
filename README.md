@@ -33,7 +33,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/instruments-dark.svg">
-  <img alt="Languages: Rust, Python, Kotlin, SQL, JavaScript. Systems: async I/O, applied cryptography, peer-to-peer networking, APIs and WebSockets, observability. Methods: formal specification with TLA+, property-based testing, statistical modelling, graph algorithms, reproducible benchmarks. Infrastructure: Docker, GitHub Actions, AWS, Linux, ARM cross-builds." src="assets/instruments-light.svg" width="100%">
+  <img alt="Languages: Rust, Python, Kotlin, SQL, JavaScript. Systems: async I/O, applied cryptography, peer-to-peer networking, APIs and WebSockets, observability. Methods: formal specification with TLA+, property-based testing, statistical modelling, graph algorithms, reproducible benchmarks. Infrastructure: Docker, GitHub Actions, AWS Academy Graduate, Linux, ARM cross-builds." src="assets/instruments-light.svg" width="100%">
 </picture>
 
 <picture>

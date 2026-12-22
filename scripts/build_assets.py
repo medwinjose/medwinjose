@@ -425,7 +425,7 @@ INSTRUMENTS = [
                          "Observability"]),
     ("METHODS", "blush", ["TLA+ specification", "Property-based testing", "Statistical modelling",
                           "Graph algorithms", "Reproducible benchmarks"]),
-    ("INFRASTRUCTURE", "butter", ["Docker", "GitHub Actions", "AWS (certified)", "Linux", "ARM cross-builds"]),
+    ("INFRASTRUCTURE", "butter", ["Docker", "GitHub Actions", "AWS Academy Graduate", "Linux", "ARM cross-builds"]),
 ]
 RULE_L, RULE_R = 78, W - 78  # the end diamonds of every section rule
 
