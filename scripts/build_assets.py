@@ -371,9 +371,9 @@ def _bar(x, base, w, h, color, rng) -> str:
 
 
 PROJECTS = [  # a hook only; the repositories hold the detail
-    dict(key="crci", url="crci", kicker="DISTRIBUTED SYSTEMS  ·  v2.1  ·  PREPRINT", title="CRCI", motif=motif_crci, motif_w=117.4,  # rightmost node edge
+    dict(key="crci", url="crci", kicker="DISTRIBUTED SYSTEMS  ·  v2.1", title="CRCI", motif=motif_crci, motif_w=117.4,  # rightmost node edge
          hook="Local misbehaviour isolation for mesh networks, without consensus.",
-         figure=("162 of 162 runs", "REPLAYER BANNED, 0 HONEST NODES HIT")),
+         figure=("162 of 162 runs", "REPLAYER BANNED, 0 HONEST BANNED")),
     dict(key="sentinel", url="sentinel", kicker="MARKET MICROSTRUCTURE  ·  RUST", title="SENTINEL", motif=motif_sentinel, motif_w=122,  # end of the depth baseline
          hook="An order-book exchange that stays correct when replicas fail or lie.",
          figure=("300 runs", "WITH CRASHES AND PARTITIONS, 0 DIVERGED")),
